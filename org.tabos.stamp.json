@@ -18,14 +18,11 @@
     "--talk-name=org.gnome.evolution.dataserver.Calendar8",
     "--talk-name=org.gnome.evolution.dataserver.Sources5",
     "--talk-name=org.gnome.evolution.dataserver.Subprocess.Backend",
-    "--filesystem=~/.pki/nssdb:r",
-    "--filesystem=~/.cache/evolution:rw",
-    "--filesystem=~/.config/evolution:rw",
-    "--filesystem=xdg-config/pki:r",
-    "--filesystem=~/.gnupg:r",
-    "--filesystem=xdg-config/gnupg:r",
-    "--filesystem=xdg-run/gnupg",
-    "--filesystem=xdg-run/p11-kit/pkcs11"
+    "--talk-name=org.gnome.Settings",
+    "--filesystem=~/.pki/nssdb:rw",
+    "--filesystem=~/.cache/evolution:ro",
+    "--filesystem=~/.gnupg:rw",
+    "--filesystem=xdg-run/gnupg"
   ],
   "cleanup": [
     "/include",
@@ -354,8 +351,8 @@
         {
           "type": "git",
           "url" : "https://gitlab.gnome.org/jbrummer/stamp.git",
-          "tag" : "0.6.1",
-          "commit" : "c2963bea7eb361229030a75fcaba6a0723b711d8"
+          "tag" : "0.6.2",
+          "commit" : "4829a893632af852c222d62a078ce2906155b1eb"
         }
       ]
     }
